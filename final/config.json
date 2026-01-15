@@ -1,0 +1,40 @@
+{
+  "default_values": {
+  "weight_kg": 60.0,
+  "height_cm": 160.0,
+  "trimester": 1,
+  "activity_level": "Moderately Active"
+},
+  "weight_kg_limits": {
+  "min": 40,
+  "max": 200
+},
+"height_cm_limits": {
+  "min": 140,
+  "max": 220
+},
+  "age_limits": {
+  "min": 18,
+  "max": 60
+},
+  "default_age": 18,
+  "medical_conditions": ["None", "Gestational Diabetes", "Preeclampsia"],
+  "activity_levels": ["Sedentary", "Lightly Active", "Moderately Active", "Very Active"],
+  "password_rules": {
+    "min_length": 8,
+    "require_uppercase": true,
+    "require_digit": true
+  },
+
+    "gd_glucose_targets": {
+        "fasting": {"min": 70, "max": 95},
+        "postprandial": {"min": 100, "max": 140}
+    },
+  "notifications": {
+    "reminders": {
+        "meal_logging": "Don't forget to log your meals!",
+        "metric_check": "Time to check your glucose levels"
+    }
+
+}
+}

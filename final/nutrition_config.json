@@ -1,0 +1,12 @@
+{
+  "baseline_nutrients": {
+  "folate": 400,
+  "iron": 27,
+  "calcium": 1000,
+  "zinc": 11
+},
+  "trimester_adjustments": {
+    "calories": [0, 340, 452],
+    "protein": [0, 25, 50]
+  }
+}
